@@ -1,0 +1,1 @@
+# pot-app-translate-plugin-lingva
